@@ -1,2 +1,2 @@
 # changetaloc-telechargements
-Téléchargements officiels de ChangeTaLoc. Site : chagetaloc.com
+Téléchargements officiels de ChangeTaLoc. Site : changetaloc.com
